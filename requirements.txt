@@ -1,0 +1,11 @@
+# 本地 CPU 开发环境依赖（公司/家里两台电脑都装这份）
+# 安装：pip install -r requirements.txt
+numpy
+opencv-python
+Pillow
+requests
+
+# 以下依赖只在 Colab（GPU）上安装，本地不需要：
+# torch / torchvision（Colab 预装）
+# realesrgan / basicsr（修复模型）
+# pyiqa（无参考图像质量评估）

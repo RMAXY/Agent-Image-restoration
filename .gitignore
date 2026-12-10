@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# 模型权重（体积大，各机器自行下载，不进仓库）
+weights/
+*.pth
+*.onnx
+
+# 数据集与实验输出（云盘/Drive 保存）
+data/
+outputs/
+experiments/results/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
